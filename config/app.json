@@ -1,6 +1,10 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "TaBungaN",
+  "packageName": "com.web2apk.tabunganmf7r",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "file_manager",
+    "wifi_state",
+    "wake_lock"
+  ]
 }
